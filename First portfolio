@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Kalim Ullah Afridi </title>
+
+  <meta name="description" content="کلیم اللہ آفریدی (جنہیں کلیم کے نام سے بھی جانا جاتا ہے) کے آفیشل پورٹ فولیو میں خوش آمدید۔ میری پروفائل، مہارتوں، پروجیکٹس اور ویب ڈویلپمنٹ کے سفر کا جائزہ لیں۔">
+  <meta name="author" content="Kalimullah Afridi">
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://kafridi1.github.io/kalimullah/">
+  <link rel="icon" type="image/png" href="kalimullah.png">
+
+  <meta name="google-site-verification" content="RjecXtKaaRfjfrV7dbvdybVVBD-SKlffAkEPB40-i24">
+
+  <meta property="og:title" content="Kalim Ullah">
+  <meta property="og:description" content="Explore my personal profile, skills and projects.">
+  <meta property="og:url" content="https://kafridi1.github.io/kalimullah/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://kafridi1.github.io/kalimullah/kalimullah.png">
+
+  <meta name="theme-color" content="#ff0000">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kalim Ullah Afridi",
+    "alternateName": ["Kalim", "Kalim Ullah", "Kalim Afridi"],
+    "url": "https://kafridi1.github.io/kalimullah/",
+    "image": "https://kafridi1.github.io/kalimullah/kalimullah.png",
+    "sameAs": ["https://github.com/kafridi1"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #080d1a;
+      --surface: #111a2c;
+      --blue: #38bdf8;
+      --purple: #818cf8;
+      --white: #f8fafc;
+      --muted: #a7b5ca;
+      --border: rgba(148,163,184,.16);
+      --green: #25D366;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a { text-decoration: none; }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8,13,26,.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--blue);
+      font-size: 24px;
+      font-weight: 800;
+    }
+
+    .logo span { color: white; }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+    }
+
+    nav a {
+      color: #d3dbea;
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    nav a:hover { color: var(--blue); }
+
+    .nav-btn {
+      background: linear-gradient(120deg,#0284c7,#6366f1);
+      padding: 10px 17px;
+      color: white;
+      border-radius: 8px;
+    }
+
+    /* BUTTONS */
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 27px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 23px;
+      border-radius: 9px;
+      font-weight: bold;
+      color: white;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px #0284c733;
+    }
+
+    .btn-primary {
+      background: linear-gradient(120deg,#0284c7,#6366f1);
+    }
+
+    .btn-outline {
+      border: 1px solid #46546b;
+    }
+
+    .btn-whatsapp {
+      background: var(--green);
+      color: #052e16;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 680px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 450px;
+      height: 450px;
+      background: #2563eb;
+      filter: blur(180px);
+      opacity: .2;
+      right: -100px;
+      top: 80px;
+      border-radius: 50%;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      align-items: center;
+      gap: 60px;
+      padding: 75px 0;
+      position: relative;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 15px;
+      border: 1px solid rgba(56,189,248,.3);
+      border-radius: 50px;
+      color: var(--blue);
+      background: rgba(56,189,248,.07);
+      font-size: 13px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px,6vw,70px);
+      line-height: 1.12;
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg,#38bdf8,#818cf8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero h2 {
+      color: #d1dbea;
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 570px;
+      font-size: 16px;
+    }
+
+    .photo-wrap {
+      display: flex;
+      justify-content: center;
+    }
+
+    .photo-frame {
+      width: min(350px,80vw);
+      aspect-ratio: 1;
+      border-radius: 35px;
+      padding: 5px;
+      background: linear-gradient(135deg,#38bdf8,#6366f1,#a78bfa);
+      box-shadow: 0 20px 70px #0284c733;
+      transform: rotate(3deg);
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 31px;
+      display: block;
+      background: var(--surface);
+    }
+
+    /* GENERAL SECTIONS */
+
+    section:not(.hero) {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-heading small {
+      color: var(--blue);
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(30px,4vw,42px);
+      margin-top: 10px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* ABOUT */
+
+    .about-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .about-text, .info-box {
+      background: var(--surface);
+      padding: 30px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    .about-text h3 {
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    .about-text p {
+      color: var(--muted);
+      margin-bottom: 13px;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-row:last-child { border: 0; }
+    .info-row span:first-child { color: var(--muted); }
+    .info-row span:last-child { color: var(--blue); }
+
+    /* SKILLS */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 27px;
+      transition: .3s;
+    }
+
+    .skill-card:hover, .project-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--blue);
+    }
+
+    .skill-icon {
+      font-size: 30px;
+      margin-bottom: 14px;
+    }
+
+    .skill-card h3 {
+      color: var(--blue);
+      margin-bottom: 9px;
+    }
+
+    .skill-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* PROJECTS */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      padding: 30px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      transition: .3s;
+    }
+
+    .project-number {
+      color: var(--blue);
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .project-card h3 {
+      font-size: 23px;
+      margin: 12px 0;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .project-link {
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    /* CONTACT */
+
+    .contact-box {
+      max-width: 750px;
+      margin: auto;
+      text-align: center;
+      background: linear-gradient(135deg,#12243c,#171d3a);
+      padding: 50px 25px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+    }
+
+    .contact-box h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    .contact-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 27px 10px;
+      text-align: center;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer a { color: var(--blue); }
+
+    /* WHATSAPP FLOATING BUTTON */
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 200;
+      background: var(--green);
+      color: #052e16;
+      padding: 13px 19px;
+      border-radius: 50px;
+      font-weight: bold;
+      box-shadow: 0 5px 25px #0006;
+      transition: .3s;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-4px);
+    }
+
+    /* MOBILE */
+
+    @media(max-width:800px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 45px;
+      }
+
+      .hero p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .buttons { justify-content: center; }
+
+      .photo-frame { width: min(280px,70vw); }
+
+      .about-box { grid-template-columns: 1fr; }
+      .skills-grid { grid-template-columns: repeat(2,1fr); }
+    }
+
+    @media(max-width:600px) {
+      .navbar {
+        flex-direction: column;
+        padding: 15px 0;
+      }
+
+      nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      nav a { font-size: 12px; }
+      .nav-btn { padding: 7px 10px; }
+
+      .hero { min-height: auto; }
+      .hero-grid { padding: 65px 0; }
+
+      section:not(.hero) { padding: 60px 0; }
+
+      .skills-grid, .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-text, .info-box { padding: 22px; }
+
+      .whatsapp-float {
+        right: 12px;
+        bottom: 12px;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="#home" class="logo">Kalim<span>.</span></a>
+
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-btn">Contact Me</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+
+      <div>
+        <span class="tag">WELCOME TO MY PERSONAL WEBSITE</span>
+
+        <h1>Hi, I'm <span>Kalimullah Afridi</span></h1>
+
+        <h2>Creative Learner & Aspiring Web Developer</h2>
+
+        <p>
+          کلیم اللہ آفریدی (جنہیں کلیم کے نام سے بھی جانا جاتا ہے) کے آفیشل پورٹ فولیو میں خوش آمدید۔ میری پروفائل، مہارتوں، پروجیکٹس اور ویب ڈویلپمنٹ کے سفر کا جائزہ لیں۔
+        </p>
+
+        <div class="buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="photo-wrap">
+        <div class="photo-frame">
+          <img src="kalimullah.png"
+               alt="Kalimullah Afridi portrait"
+               width="600" height="600">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+
+      <div class="section-heading">
+        <small>GET TO KNOW ME</small>
+        <h2>About Me</h2>
+        <p>A little introduction about who I am.</p>
+      </div>
+
+      <div class="about-box">
+
+        <div class="about-text">
+          <h3>Hello, I'm Kalimullah!</h3>
+
+          <p>
+            My name is Kalimullah Afridi. I am also known as
+            Kalim and Kalim Ullah.
+          </p>
+
+          <p>
+            I am interested in technology, websites and digital
+            creativity. I enjoy learning, experimenting with ideas
+            and improving my knowledge through practical projects.
+          </p>
+
+          <p>
+            My goal is to keep learning and create useful,
+            creative and meaningful digital experiences.
+          </p>
+        </div>
+
+        <div class="info-box">
+          <div class="info-row">
+            <span>Name</span>
+            <span>Kalimullah Afridi</span>
+          </div>
+          <div class="info-row">
+            <span>Also known as</span>
+            <span>Kalim</span>
+          </div>
+          <div class="info-row">
+            <span>Interest</span>
+            <span>Technology</span>
+          </div>
+          <div class="info-row">
+            <span>Field</span>
+            <span>Web Development</span>
+          </div>
+          <div class="info-row">
+            <span>GitHub</span>
+            <span>kafridi1</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" style="background:#0d1525;">
+    <div class="container">
+
+      <div class="section-heading">
+        <small>WHAT I EXPLORE</small>
+        <h2>My Skills & Interests</h2>
+        <p>Technologies and areas I enjoy learning.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>HTML</h3>
+          <p>Learning to structure modern web pages.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>CSS</h3>
+          <p>Exploring layouts, styling and responsive design.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>Learning interactive website development.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🔥</div>
+          <h3>Firebase</h3>
+          <p>Exploring authentication and real-time databases.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h3>GitHub</h3>
+          <p>Working with repositories and website hosting.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🚀</div>
+          <h3>Problem Solving</h3>
+          <p>Developing ideas and learning through practice.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+
+      <div class="section-heading">
+        <small>MY WORK</small>
+        <h2>Featured Projects</h2>
+        <p>Some of my digital projects and experiments.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <span class="project-number">PROJECT 01</span>
+          <h3>Personal Portfolio</h3>
+          <p>
+            My personal website where visitors can learn about
+            my profile, interests, skills and projects.
+          </p>
+          <a class="project-link"
+             href="https://kafridi1.github.io/kalimullah/"
+             target="_blank" rel="noopener noreferrer">
+            Visit Website →
+          </a>
+        </article>
+
+        <article class="project-card">
+          <span class="project-number">PROJECT 02</span>
+          <h3>Kalim Social</h3>
+          <p>
+            A social media website project exploring user accounts,
+            posts, likes, comments and real-time updates.
+          </p>
+          <a class="project-link"
+             href="https://kafridi1.github.io/kalimullah/"
+             target="_blank" rel="noopener noreferrer">
+            View Project →
+          </a>
+        </article>
+
+        <article class="project-card">
+          <span class="project-number">PROJECT 03</span>
+          <h3>Web Experiments</h3>
+          <p>
+            Small web development experiments created while
+            learning HTML, CSS and JavaScript.
+          </p>
+          <a class="project-link"
+             href="https://github.com/kafridi1"
+             target="_blank" rel="noopener noreferrer">
+            Explore GitHub →
+          </a>
+        </article>
+
+        <article class="project-card">
+          <span class="project-number">PROJECT 04</span>
+          <h3>Future Projects</h3>
+          <p>
+            More creative ideas and digital projects are part
+            of my ongoing learning journey.
+          </p>
+          <a class="project-link"
+             href="https://github.com/kafridi1"
+             target="_blank" rel="noopener noreferrer">
+            Follow My Work →
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="background:#0d1525;">
+    <div class="container">
+
+      <div class="contact-box">
+        <h2>Let's Connect!</h2>
+
+        <p>
+          Thank you for visiting my portfolio.
+          Feel free to connect with me on WhatsApp
+          or explore my work on GitHub.
+        </p>
+
+        <div class="contact-buttons">
+
+          <a class="btn btn-whatsapp"
+             href="https://wa.me/923275194757"
+             target="_blank"
+             rel="noopener noreferrer">
+            WhatsApp Me
+          </a>
+
+    
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    © <span id="year"></span> Kalimullah Afridi.
+    All Rights Reserved.
+  </p>
+  <p>Designed with care by Kalimullah Afridi.</p>
+</footer>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a class="whatsapp-float"
+   href="https://kafridi1.github.io/kalim-ullah-afridi"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contact Kalimullah on WhatsApp">
+  WhatsApp
+</a>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
